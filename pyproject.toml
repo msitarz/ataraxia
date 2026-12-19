@@ -17,17 +17,17 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "commitizen>=4.16.5",
-    "debugpy>=1.8.21",
-    "prek>=0.4.10",
-    "pyrefly>=1.1.1",
-    "pytest>=9.1.1",
+    "commitizen>=4.20.1",
+    "debugpy>=1.8.22",
+    "prek>=0.6.1",
+    "pyrefly>=1.5.3",
+    "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.15.22",
+    "ruff>=0.17.7",
 ]
 
 [build-system]
-requires = ["uv_build>=0.11.30,<0.12.0"]
+requires = ["uv_build>=0.13.16,<0.14.0"]
 build-backend = "uv_build"
 
 [project.scripts]
